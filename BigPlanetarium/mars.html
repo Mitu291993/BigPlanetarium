@@ -1,0 +1,75 @@
+<!DOCTYPE html> <!-- Declares this as an HTML5 document -->
+<html lang="en-GB"> <!-- Starts the page and sets language to British English -->
+
+<head> <!-- Contains page setup information (not visible on the page) -->
+  <meta charset="UTF-8"> <!-- Ensures text displays correctly using standard characters -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page responsive on different screen sizes -->
+  <title>Mars | BigPlanetarium</title> <!-- Title shown in the browser tab -->
+  <link rel="stylesheet" href="styles.css"> <!-- Links to external CSS file for styling -->
+</head>
+
+<body> <!-- Starts the visible content of the webpage -->
+
+<a class="skip-link" href="#main-content">Skip to main content</a> <!-- Accessibility link to jump directly to main content -->
+
+<header> <!-- Top section of the page -->
+  <div class="header-inner"> <!-- Container for header layout -->
+    <a class="logo" href="index.html">✦ BigPlanetarium</a> <!-- Logo linking back to homepage -->
+
+    <nav aria-label="Main navigation"> <!-- Navigation menu with accessibility label -->
+      <ul> <!-- List of navigation links -->
+        <li><a href="index.html">Home</a></li> <!-- Link to Home page -->
+        <li><a href="mars.html" aria-current="page">Mars</a></li> <!-- Current page link (Mars) -->
+        <li><a href="learn.html">Visit & Learn</a></li> <!-- Link to Visit & Learn page -->
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content"> <!-- Main content area -->
+
+  <section class="hero"> <!-- Main hero/banner section -->
+    <div> <!-- Container for text content -->
+      <h1>Mars: The Red Planet</h1> <!-- Main heading -->
+      <p class="lead">Mars is a cold desert world known for its red surface, dust storms, and ancient volcanoes.</p> <!-- Intro description -->
+    </div>
+
+    <!-- Image showing Mars -->
+<img 
+  src="Mars.jpg"
+  alt="Mars showing its red dusty surface with visible craters"
+  class="planet-art"
+  loading="lazy">
+  </section>
+
+  <section class="content-box"> <!-- Section for key facts -->
+    <h2>Quick Facts</h2> <!-- Section heading -->
+    <ul> <!-- Unordered list of facts -->
+      <li>Mars is the fourth planet from the Sun.</li> <!-- Fact 1 -->
+      <li>Its red colour comes from iron-rich dust.</li> <!-- Fact 2 -->
+      <li>Olympus Mons on Mars is the largest volcano in the Solar System.</li> <!-- Fact 3 -->
+      <li>Mars has two small moons called Phobos and Deimos.</li> <!-- Fact 4 -->
+    </ul>
+  </section>
+
+  <section class="content-box"> <!-- Section explaining importance of Mars -->
+    <h2>Why Mars Matters</h2> <!-- Section heading -->
+    <p>
+      Mars has fascinated scientists for many years because it may once have had liquid water on
+      its surface. Today, it is cold and dry, but evidence from spacecraft suggests rivers and lakes
+      may have existed there long ago.
+    </p> <!-- Paragraph explaining past water on Mars -->
+    <p>
+      Studying Mars helps scientists learn more about the history of planets, the possibility of life
+      beyond Earth, and the future of space exploration.
+    </p> <!-- Paragraph explaining why studying Mars is important -->
+  </section>
+
+</main>
+
+<footer> <!-- Bottom section of the page -->
+  <p>© 2026 BigPlanetarium</p> <!-- Copyright notice -->
+</footer>
+
+</body> <!-- End of visible content -->
+</html> <!-- End of HTML document -->

@@ -1,0 +1,235 @@
+/* ===== GENERAL PAGE STYLING ===== */
+body {
+  margin: 0; /* Removes default space around the page */
+  font-family: Arial, sans-serif; /* Sets the main font */
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), /* Dark overlay */
+    url("chen-liu-FE-seKViKoM-unsplash.jpg"); /* Background image */
+
+  background-size: cover; /* Makes the image fill the screen */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents image repeating */
+  background-attachment: fixed; /* Keeps background fixed when scrolling */
+
+  color: white; /* Default text colour */
+  line-height: 1.6; /* Improves text readability */
+}
+
+/* ===== SKIP LINK ACCESSIBILITY ===== */
+.skip-link {
+  position: absolute; /* Positions it off screen */
+  left: -999px; /* Hides it visually */
+}
+
+.skip-link:focus {
+  left: 10px; /* Moves it into view when focused */
+  top: 10px; /* Positions it near the top */
+  background: yellow; /* Makes it visible */
+  color: black; /* Text colour for contrast */
+  padding: 10px; /* Adds space inside */
+  z-index: 1000; /* Ensures it appears above other elements */
+}
+
+/* ===== HEADER ===== */
+header {
+  background: rgba(0, 0, 0, 0.75); /* Semi-transparent dark background */
+  padding: 1rem; /* Adds spacing inside header */
+}
+
+.header-inner {
+  display: flex; /* Uses flexbox layout */
+  justify-content: space-between; /* Spreads items apart */
+  align-items: center; /* Vertically centers items */
+  gap: 1rem; /* Adds space between items */
+}
+
+/* ===== LOGO ===== */
+.logo {
+  font-weight: bold; /* Makes text bold */
+  text-decoration: none; /* Removes underline */
+  color: white; /* Sets text colour */
+}
+
+/* ===== NAVIGATION ===== */
+nav ul {
+  list-style: none; /* Removes bullet points */
+  padding: 0; /* Removes default padding */
+  display: flex; /* Displays links in a row */
+  gap: 10px; /* Space between links */
+}
+
+nav a {
+  color: white; /* Link text colour */
+  text-decoration: none; /* Removes underline */
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: yellow; /* Highlights link on hover or current page */
+}
+
+/* ===== KEYBOARD FOCUS ===== */
+a:focus,
+button:focus,
+input:focus {
+  outline: 3px solid yellow; /* Visible outline for accessibility */
+  outline-offset: 4px; /* Adds space around outline */
+}
+
+/* ===== MAIN CONTENT ===== */
+main {
+  padding: 1rem; /* Adds space inside main content */
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  display: flex; /* Uses flexbox */
+  justify-content: space-between; /* Spreads content */
+  align-items: center; /* Aligns items vertically */
+  gap: 2rem; /* Space between elements */
+  padding: 2rem; /* Inner spacing */
+
+  animation: fadeUp 1s ease; /* Applies fade-up animation */
+
+  background: rgba(0, 0, 0, 0.45); /* Semi-transparent background */
+  border-radius: 12px; /* Rounded corners */
+}
+
+.lead {
+  font-size: 1.2rem; /* Slightly larger text */
+  max-width: 600px; /* Limits line width for readability */
+}
+
+/* ===== CONTENT BOXES ===== */
+.content-box,
+.quiz,
+.media-box {
+  padding: 20px; /* Inner spacing */
+  background: rgba(0, 0, 0, 0.7); /* Dark background */
+  margin-top: 1rem; /* Space above each box */
+  border-radius: 8px; /* Rounded corners */
+}
+
+/* ===== BUTTONS ===== */
+.btn,
+button {
+  background: yellow; /* Button colour */
+  color: black; /* Text colour */
+  padding: 16px 24px; /* Size of button */
+  display: inline-block; /* Allows spacing and sizing */
+  border: none; /* Removes border */
+  border-radius: 6px; /* Rounded edges */
+  font-weight: bold; /* Bold text */
+  cursor: pointer; /* Changes cursor to pointer */
+  text-decoration: none; /* Removes underline if it's a link */
+}
+
+.btn:hover,
+button:hover {
+  background: white; /* Changes colour on hover */
+}
+
+.space-art,
+.planet-art { /* Applies styles to both image classes */
+  width: 400px; /* Fixed width */
+  height: 400px; /* Fixed height */
+  object-fit: cover; /* Keeps image nicely cropped */
+  border-radius: 50%; /* Makes image circular */
+}
+
+.space-art {
+  animation: spin 60s linear infinite; /* Slowly rotates image */
+}
+
+.planet-art {
+  animation: float 2s ease-in-out infinite; /* Makes image float up/down */
+}
+/* ===== VIDEO ===== */
+.video-wrapper iframe {
+  width: 100%; /* Full width of container */
+  height: 300px; /* Fixed height */
+  border: 0; /* Removes border */
+}
+
+/* ===== QUIZ ===== */
+fieldset {
+  margin-bottom: 1rem; /* Space below each question */
+  border: 2px solid white; /* White border */
+}
+
+legend {
+  font-weight: bold; /* Makes question title bold */
+}
+
+label {
+  display: block; /* Each option on its own line */
+  margin: 0.5rem 0; /* Space between options */
+}
+
+/* ===== VIDEO SUMMARY ===== */
+.transcript {
+  background: #182878; /* Dark blue background */
+  padding: 10px; /* Inner spacing */
+  border-left: 4px solid yellow; /* Highlight line on the left */
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center; /* Centers text */
+  padding: 1rem; /* Inner spacing */
+  background: rgba(0, 0, 0, 0.75); /* Dark background */
+  margin-top: 2rem; /* Space above footer */
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes spin {
+  to {
+    transform: rotate(360deg); /* Rotates element fully */
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-10px); /* Moves element up slightly */
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0; /* Starts invisible */
+    transform: translateY(20px); /* Starts slightly lower */
+  }
+}
+
+/* ===== REDUCED MOTION ACCESSIBILITY ===== */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important; /* Turns off animations */
+    transition: none !important; /* Turns off transitions */
+  }
+}
+
+/* ===== MOBILE RESPONSIVE DESIGN ===== */
+@media (max-width: 700px) {
+  .header-inner,
+  .hero,
+  nav ul {
+    flex-direction: column; /* Stacks elements vertically */
+    align-items: flex-start; /* Aligns items to the left */
+  }
+
+  .hero {
+    padding: 1rem; /* Reduces padding for smaller screens */
+  }
+
+  .space-art,
+  .planet-art {
+    width: 160px; /* Smaller image size */
+    height: 160px; /* Smaller image size */
+  }
+
+  .video-wrapper iframe {
+    height: 220px; /* Reduces video height */
+  }
+}

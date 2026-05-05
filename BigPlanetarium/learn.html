@@ -1,0 +1,89 @@
+<!DOCTYPE html> <!-- Tells the browser this is an HTML5 document -->
+<html lang="en-GB"> <!-- Starts the HTML page and sets language to British English -->
+
+<head> <!-- Contains information about the page (not visible content) -->
+  <meta charset="UTF-8"> <!-- Sets character encoding so text displays correctly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes page responsive on mobile devices -->
+  <title>Visit & Learn | BigPlanetarium</title> <!-- Title shown in browser tab -->
+  <link rel="stylesheet" href="styles.css"> <!-- Links to external CSS file for styling -->
+</head>
+
+<body> <!-- Starts the visible part of the webpage -->
+
+<a class="skip-link" href="#main-content">Skip to main content</a> <!-- Accessibility link to jump straight to main content -->
+
+<header> <!-- Top section of the page -->
+  <div class="header-inner"> <!-- Container for header content -->
+    <a class="logo" href="index.html">✦ BigPlanetarium</a> <!-- Logo that links to homepage -->
+
+    <nav aria-label="Main navigation"> <!-- Navigation section with accessibility label -->
+      <ul> <!-- Unordered list for navigation links -->
+        <li><a href="index.html">Home</a></li> <!-- Link to Home page -->
+        <li><a href="mars.html">Mars</a></li> <!-- Link to Mars page -->
+        <li><a href="learn.html" aria-current="page">Visit & Learn</a></li> <!-- Current page link -->
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content"> <!-- Main content area of the page -->
+
+  <section class="hero"> <!-- Hero section (main banner area) -->
+    <div> <!-- Container for hero text -->
+      <h1>Visit & Learn</h1> <!-- Main page heading -->
+      <p class="lead">Watch, explore, and test your space knowledge.</p> <!-- Intro text -->
+    </div>
+  </section>
+
+  <section class="media-box"> <!-- Section for video content -->
+    <h2>Space Video</h2> <!-- Section heading -->
+
+    <div class="video-wrapper"> <!-- Container to help style the video -->
+      <iframe 
+        src="https://www.youtube.com/embed/D8pnmwOXhoY" <!-- YouTube video link -->
+        title="Educational video about Mars and space" <!-- Accessible title for screen readers -->
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" <!-- Permissions for video features -->
+        allowfullscreen> <!-- Allows fullscreen mode -->
+      </iframe>
+    </div>
+
+    <h3>Video Summary</h3> <!-- Subheading for summary -->
+    <p class="transcript"> <!-- Paragraph acting as a transcript/summary -->
+      This video introduces Mars and explains key facts about the planet, including its surface,
+      colour, and position in the Solar System. This summary supports users who cannot access
+      the video or prefer to read the information.
+    </p>
+  </section>
+
+  <section class="quiz"> <!-- Section for quiz -->
+    <h2>Space Quiz</h2> <!-- Quiz heading -->
+
+    <form id="space-quiz"> <!-- Form for quiz questions -->
+      <fieldset> <!-- Groups related inputs together -->
+        <legend>1. What type of galaxy is the Milky Way?</legend> <!-- Question text -->
+        <label><input type="radio" name="q1" value="wrong"> Square</label> <!-- Wrong answer option -->
+        <label><input type="radio" name="q1" value="correct"> Spiral</label> <!-- Correct answer option -->
+      </fieldset>
+
+      <fieldset> <!-- Second question group -->
+        <legend>2. Why is Mars red?</legend> <!-- Question text -->
+        <label><input type="radio" name="q2" value="correct"> Iron-rich dust</label> <!-- Correct answer -->
+        <label><input type="radio" name="q2" value="wrong"> Lava oceans</label> <!-- Wrong answer -->
+      </fieldset>
+
+      <button type="submit">Check answers</button> <!-- Button to submit quiz -->
+    </form>
+
+    <p id="quiz-result" aria-live="polite"></p> <!-- Area where quiz result will appear (accessible for screen readers) -->
+  </section>
+
+</main>
+
+<footer> <!-- Bottom section of the page -->
+  <p>© 2026 BigPlanetarium</p> <!-- Copyright text -->
+</footer>
+
+<script src="script.js"></script> <!-- Links to JavaScript file for interactivity -->
+
+</body> <!-- End of visible page -->
+</html> <!-- End of HTML document -->

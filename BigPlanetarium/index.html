@@ -1,0 +1,75 @@
+<!DOCTYPE html> <!-- Tells the browser this is an HTML5 document -->
+<html lang="en-GB"> <!-- Starts the HTML page and sets the language to British English -->
+
+<head> <!-- Contains information about the page (not shown on the page itself) -->
+  <meta charset="UTF-8"> <!-- Ensures text displays correctly using standard characters -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page scale properly on phones -->
+  <title>BigPlanetarium | Home</title> <!-- The title shown in the browser tab -->
+  <link rel="stylesheet" href="styles.css"> <!-- Links your CSS file for styling -->
+</head>
+
+<body> <!-- Starts the visible content of the webpage -->
+
+<a class="skip-link" href="#main-content">Skip to main content</a> <!-- Accessibility link to jump to main content -->
+
+<header> <!-- Top section of the page -->
+  <div class="header-inner"> <!-- Container used for layout/styling -->
+    <a class="logo" href="index.html">✦ BigPlanetarium</a> <!-- Logo that links to homepage -->
+
+    <nav aria-label="Main navigation"> <!-- Navigation area for screen readers -->
+      <ul> <!-- List of navigation links -->
+        <li><a href="index.html" aria-current="page">Home</a></li> <!-- Current page -->
+        <li><a href="mars.html">Mars</a></li> <!-- Link to Mars page -->
+        <li><a href="learn.html">Visit & Learn</a></li> <!-- Link to learning page -->
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content"> <!-- Main content area with an ID for skip link -->
+
+  <section class="hero"> <!-- Hero section (main intro area) -->
+    <div> <!-- Container for text -->
+      <h1>Explore the Milky Way</h1> <!-- Main heading -->
+      <p class="lead"> <!-- Intro paragraph -->
+        The Milky Way is our home galaxy, filled with stars, planets, gas, dust, and mystery.
+      </p>
+      <a class="btn" href="learn.html">Start Learning</a> <!-- Button linking to learning page -->
+    </div>
+
+    <img 
+  src="bryanMilky_Way_illustration.jpg"
+  alt="Illustration of the Milky Way spiral galaxy with bright glowing arms"
+  class="space-art"
+  loading="lazy">
+
+<!-- Image file path -->
+<!-- Describes image for accessibility -->
+<!-- CSS class for styling -->
+<!-- Delays loading image until needed -->
+</section>
+
+  <section class="content-box"> <!-- Section for detailed content -->
+    <h2>About the Milky Way</h2> <!-- Section heading -->
+    <p> <!-- First paragraph -->
+      The Milky Way is the galaxy that contains our Solar System. From Earth, it appears as a pale,
+      cloudy band of light across the night sky, made from billions of distant stars.
+    </p>
+    <p> <!-- Second paragraph -->
+      It is a barred spiral galaxy with around 100 to 400 billion stars. Our Sun is located about
+      27,000 light-years from the Galactic Centre, near the Orion Arm.
+    </p>
+    <p> <!-- Third paragraph -->
+      At the centre of the Milky Way is Sagittarius A*, a supermassive black hole about four million
+      times the mass of the Sun.
+    </p>
+  </section>
+
+</main>
+
+<footer> <!-- Bottom section of the page -->
+  <p>© 2026 BigPlanetarium</p> <!-- Copyright text -->
+</footer>
+
+</body> <!-- End of visible page -->
+</html> <!-- End of HTML document -->
